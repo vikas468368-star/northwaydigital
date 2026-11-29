@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://northwaydigital-in.netlify.app/sitemap.xml
